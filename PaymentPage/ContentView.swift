@@ -44,6 +44,15 @@ struct ContentView: View {
                     .padding()
                     .background(Color(.systemGray6))
                     .cornerRadius(8)
+                    .onChange(of: cardNumber){ newValue in
+                        let filtered = newValue.filter {"0123456789".contains($0)}
+                        if filtered.count > 16{
+                            cardNumber = String(filtered.prefix(16))
+                        }
+                        else{
+                            cardNumber = filtered
+                        }
+                    }
             }
 
             // AY / YIL / CVC
@@ -83,6 +92,14 @@ struct ContentView: View {
                         .padding()
                         .background(Color(.systemGray6))
                         .cornerRadius(8)
+                        .onChange(of: cvc) { newValue in
+                            let filtered = newValue.filter {"0123456789".contains($0)}
+                            if filtered.count > 3{
+                                cvc = String(filtered.prefix(3))
+                            }else{
+                                cvc = filtered
+                            }
+                        }
                 }
             }
 
