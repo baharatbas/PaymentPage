@@ -6,6 +6,14 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		82B5DE3C2E54C5DE0094D272 /* Stripe in Frameworks */ = {isa = PBXBuildFile; productRef = 82B5DE3B2E54C5DE0094D272 /* Stripe */; };
+		82B5DE3E2E54C5DE0094D272 /* StripeApplePay in Frameworks */ = {isa = PBXBuildFile; productRef = 82B5DE3D2E54C5DE0094D272 /* StripeApplePay */; };
+		82B5DE402E54C5DE0094D272 /* StripeCardScan in Frameworks */ = {isa = PBXBuildFile; productRef = 82B5DE3F2E54C5DE0094D272 /* StripeCardScan */; };
+		82B5DE422E54C5DE0094D272 /* StripeConnect in Frameworks */ = {isa = PBXBuildFile; productRef = 82B5DE412E54C5DE0094D272 /* StripeConnect */; };
+		82B5DE442E54C5DE0094D272 /* StripeFinancialConnections in Frameworks */ = {isa = PBXBuildFile; productRef = 82B5DE432E54C5DE0094D272 /* StripeFinancialConnections */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		8269A4422E4FB9C6004DB3C6 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +60,11 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				82B5DE442E54C5DE0094D272 /* StripeFinancialConnections in Frameworks */,
+				82B5DE402E54C5DE0094D272 /* StripeCardScan in Frameworks */,
+				82B5DE3C2E54C5DE0094D272 /* Stripe in Frameworks */,
+				82B5DE422E54C5DE0094D272 /* StripeConnect in Frameworks */,
+				82B5DE3E2E54C5DE0094D272 /* StripeApplePay in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +125,11 @@
 			);
 			name = PaymentPage;
 			packageProductDependencies = (
+				82B5DE3B2E54C5DE0094D272 /* Stripe */,
+				82B5DE3D2E54C5DE0094D272 /* StripeApplePay */,
+				82B5DE3F2E54C5DE0094D272 /* StripeCardScan */,
+				82B5DE412E54C5DE0094D272 /* StripeConnect */,
+				82B5DE432E54C5DE0094D272 /* StripeFinancialConnections */,
 			);
 			productName = PaymentPage;
 			productReference = 8269A4342E4FB9C5004DB3C6 /* PaymentPage.app */;
@@ -195,6 +213,9 @@
 			);
 			mainGroup = 8269A42B2E4FB9C5004DB3C6;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				82B5DE3A2E54C5DE0094D272 /* XCRemoteSwiftPackageReference "stripe-ios" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 8269A4352E4FB9C5004DB3C6 /* Products */;
 			projectDirPath = "";
@@ -558,6 +579,45 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		82B5DE3A2E54C5DE0094D272 /* XCRemoteSwiftPackageReference "stripe-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/stripe/stripe-ios";
+			requirement = {
+				kind = exactVersion;
+				version = 24.20.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		82B5DE3B2E54C5DE0094D272 /* Stripe */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 82B5DE3A2E54C5DE0094D272 /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = Stripe;
+		};
+		82B5DE3D2E54C5DE0094D272 /* StripeApplePay */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 82B5DE3A2E54C5DE0094D272 /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = StripeApplePay;
+		};
+		82B5DE3F2E54C5DE0094D272 /* StripeCardScan */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 82B5DE3A2E54C5DE0094D272 /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = StripeCardScan;
+		};
+		82B5DE412E54C5DE0094D272 /* StripeConnect */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 82B5DE3A2E54C5DE0094D272 /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = StripeConnect;
+		};
+		82B5DE432E54C5DE0094D272 /* StripeFinancialConnections */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 82B5DE3A2E54C5DE0094D272 /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = StripeFinancialConnections;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 8269A42C2E4FB9C5004DB3C6 /* Project object */;
 }

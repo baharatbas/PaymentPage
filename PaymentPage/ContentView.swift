@@ -14,7 +14,7 @@ struct ContentView: View {
         VStack(spacing: 20) {
             // Başlık
             VStack {
-                Text("Bahar Yazılım A.Ş.")
+                Text("LingoPod Yazılım A.Ş.")
                     .font(.title2)
                     .bold()
                 Text("Güvenli Ödeme Sayfası")
